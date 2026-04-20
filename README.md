@@ -1,4 +1,4 @@
-# Expense Tracker
+# Expense-Tracker
 A simple and efficient expense tracking application built using the MERN (MongoDB, Express.js, React.js, Node.js) stack. Track your income and expenses, visualize data with charts, and manage your financial habits effortlessly.
 
 **Features**
